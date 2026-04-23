@@ -1,0 +1,17 @@
+Coloca aqui las siguientes imagenes:
+
+1. /public/logo.png
+   - Logo de la marca (cuadrado o rectangular, fondo transparente preferible)
+   - Usado en: Navbar (esquina superior izquierda) y Footer
+   - Tamaño recomendado: 200x200px o 400x200px
+
+2. /public/image_0.png
+   - Imagen de referencia de estética/marca (la que mencionaste)
+   - Usado como referencia de diseño
+
+3. /public/kit-product.png
+   - Foto o render del Kit de Recuperación (los sobres)
+   - Usado en: Sección "El Kit" (reemplaza el mockup animado actual)
+   - Tamaño recomendado: 800x800px, fondo transparente o oscuro
+
+Una vez que tengas las imagenes, avísame y las conecto al código.
