@@ -1,3 +1,5 @@
+"use client";
+
 import { CheckCircle2, FlaskConical, PackageCheck, Star } from "lucide-react";
 
 const ingredients = [
